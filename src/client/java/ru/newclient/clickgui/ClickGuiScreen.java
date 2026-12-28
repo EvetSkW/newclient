@@ -36,7 +36,8 @@ public class ClickGuiScreen extends Screen {
     }
 
     private static Component buttonText(Module module) {
-        return Component.literal(module.getName() + (module.isEnabled() ? " [ON]" : " [OFF]"));
+        return Component.literal(module.getCategory().getDisplayName() + " | " + module.getName()
+                + (module.isEnabled() ? " [ON]" : " [OFF]"));
     }
 
     @Override

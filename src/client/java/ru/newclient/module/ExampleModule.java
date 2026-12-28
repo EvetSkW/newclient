@@ -2,7 +2,7 @@ package ru.newclient.module;
 
 public class ExampleModule extends Module {
     public ExampleModule() {
-        super("Example", "Example toggle module");
+        super("Example", "Example toggle module", ModuleCategory.MISC);
     }
 
     @Override

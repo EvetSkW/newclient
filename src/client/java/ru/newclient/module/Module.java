@@ -7,11 +7,13 @@ import ru.newclient.NewClient;
 public abstract class Module {
     private final String name;
     private final String description;
+    private final ModuleCategory category;
     private boolean enabled;
 
-    protected Module(String name, String description) {
+    protected Module(String name, String description, ModuleCategory category) {
         this.name = name;
         this.description = description;
+        this.category = category;
     }
 
     public void toggle() {
@@ -37,6 +39,9 @@ public abstract class Module {
     protected void onDisable() {
     }
 
+    public void onTick(Minecraft client) {
+    }
+
     protected void sendMessage(String message) {
         var player = Minecraft.getInstance().player;
         if (player != null) {
@@ -50,6 +55,10 @@ public abstract class Module {
 
     public String getDescription() {
         return description;
+    }
+
+    public ModuleCategory getCategory() {
+        return category;
     }
 
     public boolean isEnabled() {

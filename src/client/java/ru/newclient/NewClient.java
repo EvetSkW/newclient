@@ -7,6 +7,11 @@ import ru.newclient.clickgui.ClickGui;
 import ru.newclient.config.ConfigManager;
 import ru.newclient.module.ExampleModule;
 import ru.newclient.module.ModuleManager;
+import ru.newclient.module.combat.KillAuraModule;
+import ru.newclient.module.misc.UnHookModule;
+import ru.newclient.module.movement.NoFallModule;
+import ru.newclient.module.movement.SprintModule;
+import ru.newclient.module.render.WatermarkModule;
 
 public class NewClient implements ClientModInitializer {
     public static final String MOD_ID = "newclient";
@@ -23,7 +28,13 @@ public class NewClient implements ClientModInitializer {
         instance = this;
 
         moduleManager = new ModuleManager();
+        moduleManager.register(new KillAuraModule());
+        moduleManager.register(new SprintModule());
+        moduleManager.register(new NoFallModule());
+        moduleManager.register(new WatermarkModule());
         moduleManager.register(new ExampleModule());
+        // UnHook goes last so config load restores module states correctly
+        moduleManager.register(new UnHookModule());
 
         configManager = new ConfigManager();
         configManager.load();

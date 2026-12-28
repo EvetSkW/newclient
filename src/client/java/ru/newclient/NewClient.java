@@ -3,7 +3,6 @@ package ru.newclient;
 import net.fabricmc.api.ClientModInitializer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import ru.newclient.clickgui.ClickGui;
 import ru.newclient.config.ConfigManager;
 import ru.newclient.module.ExampleModule;
 import ru.newclient.module.ModuleManager;
@@ -52,8 +51,6 @@ public class NewClient implements ClientModInitializer {
 
         configManager = new ConfigManager();
         configManager.load();
-
-        ClickGui.init();
 
         LOGGER.info("{} initialized", NAME);
     }

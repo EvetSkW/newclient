@@ -5,7 +5,8 @@
   "client": [
     "GuiMixin",
     "HudMixin",
-    "MultiPlayerGameModeMixin"
+    "MultiPlayerGameModeMixin",
+    "KeyboardHandlerMixin"
   ],
   "injectors": {
     "defaultRequire": 1

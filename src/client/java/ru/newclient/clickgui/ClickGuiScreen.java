@@ -1,6 +1,6 @@
 package ru.newclient.clickgui;
 
-import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
+import com.mojang.blaze3d.platform.InputConstants;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.Screen;
@@ -54,7 +54,7 @@ public class ClickGuiScreen extends Screen {
 
     @Override
     public boolean keyPressed(KeyEvent event) {
-        if (KeyMappingHelper.isActiveAndMatches(ClickGui.getKeyMapping(), event)) {
+        if (InputConstants.getKey(event).getValue() == ClickGui.OPEN_KEY) {
             onClose();
             return true;
         }

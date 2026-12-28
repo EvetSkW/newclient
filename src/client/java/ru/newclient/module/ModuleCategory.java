@@ -3,6 +3,7 @@ package ru.newclient.module;
 public enum ModuleCategory {
     COMBAT("Combat"),
     MOVEMENT("Movement"),
+    PLAYER("Player"),
     RENDER("Render"),
     MISC("Misc");
 

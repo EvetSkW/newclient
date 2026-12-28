@@ -15,10 +15,11 @@ import ru.newclient.module.misc.UnHookModule;
 import ru.newclient.module.movement.NoFallModule;
 import ru.newclient.module.movement.SpiderModule;
 import ru.newclient.module.movement.SprintModule;
+import ru.newclient.module.player.LockSlotModule;
 import ru.newclient.module.render.CrosshairModule;
 import ru.newclient.module.render.FullbrightModule;
+import ru.newclient.module.render.HudModule;
 import ru.newclient.module.render.KillEffectModule;
-import ru.newclient.module.render.WatermarkModule;
 
 public class NewClient implements ClientModInitializer {
     public static final String MOD_ID = "newclient";
@@ -42,10 +43,11 @@ public class NewClient implements ClientModInitializer {
         moduleManager.register(new SprintModule());
         moduleManager.register(new NoFallModule());
         moduleManager.register(new SpiderModule());
-        moduleManager.register(new WatermarkModule());
+        moduleManager.register(new HudModule());
         moduleManager.register(new FullbrightModule());
         moduleManager.register(new CrosshairModule());
         moduleManager.register(new KillEffectModule());
+        moduleManager.register(new LockSlotModule());
         moduleManager.register(new ExampleModule());
         // UnHook goes last so config load restores module states correctly
         moduleManager.register(new UnHookModule());

@@ -54,6 +54,7 @@ public class ClickGuiScreen extends Screen {
     @Override
     public boolean keyPressed(KeyEvent event) {
         if (event.key() == ClickGui.OPEN_KEY) {
+            ru.newclient.NewClient.LOGGER.info("Closing ClickGUI");
             onClose();
             return true;
         }

@@ -1,6 +1,5 @@
 package ru.newclient.clickgui;
 
-import com.mojang.blaze3d.platform.InputConstants;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.Screen;
@@ -54,7 +53,7 @@ public class ClickGuiScreen extends Screen {
 
     @Override
     public boolean keyPressed(KeyEvent event) {
-        if (InputConstants.getKey(event).getValue() == ClickGui.OPEN_KEY) {
+        if (event.key() == ClickGui.OPEN_KEY) {
             onClose();
             return true;
         }

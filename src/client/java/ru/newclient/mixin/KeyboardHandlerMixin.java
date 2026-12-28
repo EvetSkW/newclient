@@ -1,6 +1,5 @@
 package ru.newclient.mixin;
 
-import com.mojang.blaze3d.platform.InputConstants;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.KeyboardHandler;
 import net.minecraft.client.input.KeyEvent;
@@ -16,20 +15,15 @@ import ru.newclient.clickgui.ClickGuiScreen;
 public abstract class KeyboardHandlerMixin {
     @Inject(method = "keyPress", at = @At("HEAD"))
     private void newclient$openClickGui(long window, int action, KeyEvent event, CallbackInfo ci) {
-        Minecraft client = Minecraft.getInstance();
-        int keyValue = InputConstants.getKey(event).getValue();
-        if (action == 1) {
-            NewClient.LOGGER.info("[debug] key press: key={}, keycode={}, keyValue={}, screen={}",
-                    event.key(), event.keycode(), keyValue, client.gui.screen());
-        }
-        if (action != 1) { // GLFW press only, not release/repeat
+        if (action != 1) { // press only, not release/repeat
             return;
         }
+        Minecraft client = Minecraft.getInstance();
         if (client.player == null || client.gui.screen() != null) {
             return;
         }
-        if (keyValue == ClickGui.OPEN_KEY) {
-            NewClient.LOGGER.info("[debug] opening ClickGUI");
+        if (event.key() == ClickGui.OPEN_KEY) {
+            NewClient.LOGGER.info("Opening ClickGUI");
             client.gui.setScreen(new ClickGuiScreen());
         }
     }

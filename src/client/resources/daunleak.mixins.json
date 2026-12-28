@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "ru.newclient.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "GuiMixin",
+    "HudMixin",
+    "MultiPlayerGameModeMixin",
+    "KeyboardHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -31,7 +31,7 @@ public abstract class MultiPlayerGameModeMixin {
         if (killEffect != null && killEffect.isEnabled()
                 && player == Minecraft.getInstance().player
                 && target instanceof LivingEntity living && !living.isAlive()) {
-            player.sendSystemMessage(Component.literal("[NewClient] Kill: " + living.getName().getString()));
+            player.sendSystemMessage(Component.literal("[DaunLeak] Kill: " + living.getName().getString()));
         }
     }
 

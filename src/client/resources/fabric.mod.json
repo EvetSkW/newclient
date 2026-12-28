@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "newclient",
+  "id": "daunleak",
   "version": "${version}",
-  "name": "NewClient",
-  "description": "Custom Fabric client for Minecraft 26.3",
+  "name": "DaunLeak",
+  "description": "DaunLeak client for Minecraft 26.3 (Fabric)",
   "authors": [
     "EvetSkW"
   ],
@@ -15,7 +15,7 @@
     ]
   },
   "mixins": [
-    "newclient.mixins.json"
+    "daunleak.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=${loader_version}",

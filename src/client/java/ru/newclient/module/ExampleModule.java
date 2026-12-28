@@ -7,11 +7,11 @@ public class ExampleModule extends Module {
 
     @Override
     protected void onEnable() {
-        sendMessage("[NewClient] Example enabled");
+        sendMessage("[DaunLeak] Example enabled");
     }
 
     @Override
     protected void onDisable() {
-        sendMessage("[NewClient] Example disabled");
+        sendMessage("[DaunLeak] Example disabled");
     }
 }

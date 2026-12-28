@@ -29,7 +29,7 @@ public class UnHookModule extends Module {
                 module.setEnabled(false);
             }
         }
-        sendMessage("[NewClient] UnHook enabled: all modules disabled");
+        sendMessage("[DaunLeak] UnHook enabled: all modules disabled");
     }
 
     @Override
@@ -39,6 +39,6 @@ public class UnHookModule extends Module {
             module.setEnabled(true);
         }
         savedModules.clear();
-        sendMessage("[NewClient] UnHook disabled: modules restored");
+        sendMessage("[DaunLeak] UnHook disabled: modules restored");
     }
 }

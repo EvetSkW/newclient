@@ -15,7 +15,7 @@ import java.nio.file.Path;
 public class ConfigManager {
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
 
-    private final Path path = FabricLoader.getInstance().getConfigDir().resolve("newclient.json");
+    private final Path path = FabricLoader.getInstance().getConfigDir().resolve("daunleak.json");
     private boolean loading;
 
     public void load() {

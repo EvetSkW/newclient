@@ -22,8 +22,8 @@ import ru.newclient.module.render.HudModule;
 import ru.newclient.module.render.KillEffectModule;
 
 public class NewClient implements ClientModInitializer {
-    public static final String MOD_ID = "newclient";
-    public static final String NAME = "NewClient";
+    public static final String MOD_ID = "daunleak";
+    public static final String NAME = "DaunLeak";
     public static final Logger LOGGER = LoggerFactory.getLogger(NAME);
 
     private static NewClient instance;
